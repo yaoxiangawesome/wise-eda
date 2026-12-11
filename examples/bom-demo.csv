@@ -1,0 +1,11 @@
+ref,value,footprint,qty,unit_price,lcsc,type,nc,alt,note
+C1,100nF,0603,1,0.01,C14663,basic,,CL10B104KB8NNNC,去耦
+C2;不妨试试,100nF,0603,2,0.01,C14663,basic,,,去耦
+R1,100K,0603,1,0.01,C25803,basic,,RC0603FR-07100KL,复位上拉
+R2,22R,0603,1,0.01,C23345,basic,,,串阻
+U1,ESP32-P4,QFN-100,1,25.00,C9900001,extended,,,主控
+J1,DF40PG-26DS-04V,DF40-26P-0.4mm,1,6.50,C424402,extended,,,0.4mm必须SMT
+J2,HDR-1x4,1x4,1,0.30,C12345,basic,,,调试口
+R9,0R,0603,1,0.01,,nc,NC,,预留不贴
+R10,0R,0603,1,0.01,,nc,NC,,预留不贴
+U2,AMS1117-3.3,SOT-223,1,0.35,C6186,basic,,LM1117-3.3,注意散热

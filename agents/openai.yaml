@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wise EDA"
+  short_description: "原理图到打板的硬件设计总控，含成本、焊接难度与自验证"
+  default_prompt: "Use $wise-eda to take this hardware idea from requirements to a manufacturable board, checking cost and assembly difficulty at every gate."

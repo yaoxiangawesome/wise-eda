@@ -1,0 +1,20 @@
+{
+  "name": "wise-eda",
+  "version": "1.1.0",
+  "description": "End-to-end PCB design skill: requirements, schematic, component sourcing with cost and hand-soldering difficulty, layout, routing, DFM for JLCPCB, and a self-verification loop with deterministic scripts.",
+  "author": {
+    "name": "local"
+  },
+  "license": "MIT",
+  "keywords": ["pcb", "schematic", "hardware", "eda", "easyeda", "kicad", "jlcpcb", "bom", "dfm"],
+  "skills": "./",
+  "interface": {
+    "displayName": "Wise EDA",
+    "shortDescription": "Schematic to manufacturable board, with cost and solderability gates.",
+    "longDescription": "A six-gate workflow from requirements freeze to order release. Covers power tree sizing, schematic conventions and ERC rules, component selection weighted by cost and hand-soldering difficulty, layout and routing constraints, JLCPCB process limits and DFM, plus static verification scripts (netlist connectivity and BOM/cost audit) and a bring-up procedure for the first board.",
+    "developerName": "local",
+    "category": "Development & Code Tools",
+    "capabilities": ["Read", "Write", "Shell"],
+    "websiteURL": ""
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "wise-eda",
+  "version": "1.1.0",
+  "description": "End-to-end PCB design skill: requirements, schematic, component sourcing with cost and hand-soldering difficulty, layout, routing, DFM for JLCPCB, and a self-verification loop with deterministic scripts.",
+  "author": {
+    "name": "local",
+    "url": ""
+  },
+  "license": "MIT",
+  "keywords": ["pcb", "schematic", "hardware", "eda", "easyeda", "kicad", "jlcpcb", "bom", "dfm", "layout", "routing"],
+  "skills": "./"
+}
